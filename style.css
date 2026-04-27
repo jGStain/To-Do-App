@@ -1,0 +1,196 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("/images/11e223e0-adfc-4a8b-af7b-0b8b996ad0a9.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    font-size: 16px;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+}
+
+header h1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 2em;
+    font-size: 3rem;
+}
+
+main {
+    flex: 1;
+}
+
+.btn {
+    align-self: center;
+    margin-bottom: 3em;
+    width: 80%;
+    font-size: 1.115rem;
+    padding: 0.5em 0;
+    border: none;
+    border-radius: 6px;
+    color: #ffffff;
+    background-color: #54D1FC;
+}
+
+.btn:hover {
+    cursor: pointer;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    right: 0;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    height: 125px;
+    width: 250px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 6px 2px #666;
+    background-color: #22B4F4;
+    color: whitesmoke;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+.close-modal-btn-container {
+    text-align: right;
+    margin: 9px;
+}
+
+.modal-close-btn {
+  font-size: 12px;
+  font-weight: bold;
+  background-color: transparent;
+  border: 1px solid transparent;
+  color: whitesmoke;
+}
+
+.modal-close-btn:hover,
+.modal-close-btn:active {
+    color: red;
+    cursor: pointer;
+}
+
+input {
+    margin: 3px auto; 
+    border: 1px solid #212529;
+    padding: 10px;
+    width: 90%;
+    border-radius: 3px;
+}
+
+#task-confirm {
+    margin: 15px auto;
+    padding: 5px 9px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    color: #ffffff;
+    background-color: #1C42BD;
+}
+
+#task-confirm:hover {
+    cursor: pointer;
+    color: #1C42BD;
+    background-color: #ffffff;
+}
+
+.task-container {
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    height: 65vh;
+}
+
+.new-task {
+    display: flex;
+    align-items: center;
+    padding: 2px;
+    margin-top: 10px;
+    margin-left: 10px;
+    width: 100%;
+    height: 40px;
+    color: #ffffff;
+    font-size: 1.75rem;
+}
+
+.task-comp {
+    height: 15px;
+    width: 15px;
+    border: 1px solid black;
+    border-radius: 50%;
+    margin-right: 10px;
+    margin-left: 5px;
+}
+
+.task-comp:hover {
+    cursor: pointer;
+    background-color: red;
+}
+
+@media (min-width: 768px) {
+    header h1 {
+        font-size: 5rem;
+        margin-top: 1em;
+    }
+
+    .modal {
+        height: 175px;
+        width: 300px;
+    }
+
+    #task-confirm {
+        margin: 30px auto;
+        padding: 7px 11px;
+        font-size: 1.5rem;
+    }
+
+    input {
+        margin: 3px auto; 
+        padding: 15px;
+        
+    }
+
+    .modal-close-btn {
+        font-size: 1rem;
+    }
+
+    .btn {
+        width: 60%;
+        font-size: 1.5rem;
+    }
+
+    .task-container {
+        display: flex;
+        flex-direction: column;
+        margin: 20px;
+        height: 65vh;
+    }
+
+    .new-task {
+        margin-top: 30px;
+        margin-left: 100px;
+        width: 100%;
+        height: 40px;
+        color: #ffffff;
+        font-size: 2.25rem;
+    }
+
+    .task-comp {
+        height: 20px;
+        width: 20px;
+        margin-right: 15px;
+        margin-left: 5px;
+    }
+}
